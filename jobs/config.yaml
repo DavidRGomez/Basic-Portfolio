@@ -1,0 +1,29 @@
+target_titles:
+  - Software Engineer
+  - Full Stack Developer
+  - Frontend Engineer
+  - Frontend Developer
+  - Web Developer
+  - JavaScript Engineer
+  - React Developer
+remote_only: true
+min_salary_usd: 110000
+min_hourly_usd: 53
+excluded_companies: []
+keywords_boost:
+  - react
+  - node
+  - python
+  - javascript
+  - typescript
+  - html
+  - css
+  - php
+locations_us_only: true
+posted_within_days: 7
+sources:
+  - remotive
+  - remoteok
+  - weworkremotely
+  - adzuna
+per_source_limit: 50
