@@ -1,0 +1,63 @@
+@page {
+  size: Letter;
+  margin: 0.6in 0.7in;
+}
+
+body {
+  font-family: "Helvetica", "Arial", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.35;
+  color: #1c1c1c;
+}
+
+h1 {
+  font-size: 18pt;
+  margin: 0 0 4pt 0;
+  color: #0b3d91;
+  border-bottom: 1.5pt solid #0b3d91;
+  padding-bottom: 2pt;
+}
+
+h2 {
+  font-size: 12pt;
+  margin: 12pt 0 4pt 0;
+  color: #0b3d91;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 0.5pt solid #888;
+  padding-bottom: 1pt;
+}
+
+h3 {
+  font-size: 11pt;
+  margin: 8pt 0 2pt 0;
+  color: #222;
+}
+
+p, li {
+  margin: 2pt 0;
+}
+
+ul {
+  margin: 2pt 0 4pt 16pt;
+  padding: 0;
+}
+
+a {
+  color: #0b3d91;
+  text-decoration: none;
+}
+
+hr {
+  border: none;
+  border-top: 0.5pt solid #aaa;
+  margin: 6pt 0;
+}
+
+code {
+  font-family: "Menlo", "Consolas", monospace;
+  font-size: 9.5pt;
+  background: #f3f3f3;
+  padding: 0 2pt;
+  border-radius: 2pt;
+}
